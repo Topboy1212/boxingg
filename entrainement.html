@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FightTrack - Ajouter une Séance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="workout-body">
+
+    <header class="navbar">
+        <h2 class="logo-nav">Fight<span>Track</span></h2>
+        <nav>
+            <a href="dashboard.html">Tableau de Bord</a>
+            <a href="entrainement.html" class="active">Nouvelle Séance</a>
+            <a href="index.html" class="logout-btn">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main class="workout-container">
+        <div class="form-box">
+            <h2>Enregistrer un Entraînement</h2>
+            <p class="form-subtitle">Remplis les détails de ton effort du jour.</p>
+
+            <form action="dashboard.html" class="workout-form">
+                
+                <div class="form-group">
+                    <label for="workout-type">Type d'exercice</label>
+                    <select id="workout-type" required>
+                        <option value="" disabled selected>Choisir un exercice...</option>
+                        <option value="sparring">🥊 Sparring (Combat)</option>
+                        <option value="sac">🎒 Sac de frappe</option>
+                        <option value="shadow">👤 Shadow Boxing</option>
+                        <option value="cardio">🏃 Cardio / Corde à sauter</option>
+                        <option value="muscu">💪 Renforcement / Circuit</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="rounds">Nombre de Rounds</label>
+                        <input type="number" id="rounds" min="1" max="20" placeholder="Ex: 8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="duration">Durée du round (min)</label>
+                        <input type="number" id="duration" min="1" max="5" placeholder="Ex: 3" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="intensity">Intensité ressentie</label>
+                    <select id="intensity" required>
+                        <option value="low">Faible (Récupération)</option>
+                        <option value="medium" selected>Moyenne (Entraînement classique)</option>
+                        <option value="high">Élevée (Intense / Épuisant)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Notes & Ressenti (Optionnel)</label>
+                    <textarea id="notes" rows="4" placeholder="Ex: Bonnes sensations au sac aujourd'hui, bon rythme sur les crochets..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-save">VALIDER ET ENREGISTRER</button>
+                <a href="dashboard.html" class="btn-cancel">Annuler</a>
+
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

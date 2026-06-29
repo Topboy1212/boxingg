@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FightTrack - Tableau de Bord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+    <header class="navbar">
+        <h2 class="logo-nav">Fight<span>Track</span></h2>
+        <nav>
+            <a href="dashboard.html" class="active">Tableau de Bord</a>
+            <a href="entrainement.html">Nouvelle Séance</a>
+            <a href="index.html" class="logout-btn">Déconnexion</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        
+        <div class="welcome-box">
+            <h1>Bienvenue sur ton ring, <span>Champion</span> !</h1>
+            <p>Voici le résumé de tes efforts et de tes performances.</p>
+        </div>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Temps total</h3>
+                <p class="stat-number">4h 30m</p>
+                <span class="stat-desc">Cette semaine</span>
+            </div>
+            <div class="stat-card unique-red">
+                <h3>Rounds Boxés</h3>
+                <p class="stat-number">24</p>
+                <span class="stat-desc">Sac & Sparring</span>
+            </div>
+            <div class="stat-card">
+                <h3>Calories</h3>
+                <p class="stat-number">1 850</p>
+                <span class="stat-desc">Énergie brûlée</span>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h2>Derniers Entraînements</h2>
+            
+            <div class="table-container">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Type d'exercice</th>
+                            <th>Rounds</th>
+                            <th>Intensité</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>29/06/2026</td>
+                            <td>🥊 Sparring Intense</td>
+                            <td>10 rounds</td>
+                            <td><span class="badge High">Élevée</span></td>
+                        </tr>
+                        <tr>
+                            <td>26/06/2026</td>
+                            <td>🎒 Sac de frappe</td>
+                            <td>8 rounds</td>
+                            <td><span class="badge Medium">Moyenne</span></td>
+                        </tr>
+                        <tr>
+                            <td>24/06/2026</td>
+                            <td>🏃 Cardio & Corde</td>
+                            <td>6 rounds</td>
+                            <td><span class="badge Low">Faible</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
